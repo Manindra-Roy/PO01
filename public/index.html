@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Head Section start here -->
 
 <head>
     <meta charset="UTF-8" />
@@ -72,9 +73,12 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
 
-    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="css/styles.css">
 
 </head>
+<!-- head section end here -->
+
+<!-- body section -->
 
 <body>
     <div class="cursor-dot"></div>
@@ -85,10 +89,10 @@
     </div>
 
     <canvas id="constellation-bg"></canvas>
-
+    <!-- header section start here -->
     <header>
         <div class="container nav-container">
-            <a href="https://manindrasportfolio.netlify.app/" class="logo">M.Roy</a>
+            <a href="#home" class="logo">Manindra Roy</a>
             <nav class="nav-links">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
@@ -104,8 +108,10 @@
                     aria-hidden="true"></i></button>
         </div>
     </header>
-
+    <!-- header section end here -->
+    <!-- main section start here -->
     <main>
+        <!-- Hero Section start here -->
         <section class="hero" id="home">
             <div class="container hero-content">
                 <div class="hero-text">
@@ -127,10 +133,11 @@
                             rel="noopener noreferrer"><i class="fab fa-dribbble" aria-hidden="true"></i></a>
                     </div>
                 </div>
-                <div class="hero-image"><img src="home.jpg" alt="Portrait of Manindra Roy" /></div>
+                <div class="hero-image"><img src="./assets/home.jpg" alt="Portrait of Manindra Roy" /></div>
             </div>
         </section>
-
+        <!-- Hero Section end here -->
+        <!-- About Section start here -->
         <section class="section" id="about">
             <div class="container">
                 <div class="section-title">
@@ -138,7 +145,7 @@
                     <p>Get to know the person behind the code and my journey as a developer</p>
                 </div>
                 <div class="about-content">
-                    <div class="about-image"><img src="about.jpg" alt="Manindra Roy working at a desk" loading="lazy" />
+                    <div class="about-image"><img src="./assets/about.jpg" alt="Manindra Roy working at a desk" loading="lazy" />
                     </div>
                     <div class="about-text">
                         <p>I'm a passionate full-stack developer with over 5 years of experience creating digital
@@ -160,14 +167,15 @@
                                     Bengal, IN</span></div>
                             <div class="info-item"><i class="fas fa-code" aria-hidden="true"></i><span>Full-Stack
                                     Developer</span></div>
-                            <div class="info-item"><i class="fas fa-university" aria-hidden="true"></i><span>BCA,
+                            <div class="info-item"><i class="fas fa-university" aria-hidden="true"></i><span>BCA (Hons),
                                     Siliguri College (NBU)</span></div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-
+        <!-- About Section end here -->
+        <!-- Skills Section start here -->
         <section class="section" id="skills">
             <div class="container">
                 <div class="section-title">
@@ -178,9 +186,9 @@
                     <div class="skill-category fadeInUp" style="animation-delay:.1s">
                         <h3><i class="fas fa-code" aria-hidden="true"></i> Frontend</h3>
                         <div class="skill-item">
-                            <div class="skill-info"><span>React</span><span>95%</span></div>
+                            <div class="skill-info"><span>HTML5 & CSS3</span><span>90%</span></div>
                             <div class="skill-bar">
-                                <div class="skill-progress" data-width="95"></div>
+                                <div class="skill-progress" data-width="90"></div>
                             </div>
                         </div>
                         <div class="skill-item">
@@ -190,9 +198,9 @@
                             </div>
                         </div>
                         <div class="skill-item">
-                            <div class="skill-info"><span>HTML5 & CSS3</span><span>90%</span></div>
+                            <div class="skill-info"><span>React</span><span>95%</span></div>
                             <div class="skill-bar">
-                                <div class="skill-progress" data-width="90"></div>
+                                <div class="skill-progress" data-width="95"></div>
                             </div>
                         </div>
                         <div class="skill-item">
@@ -286,7 +294,8 @@
                 </div>
             </div>
         </section>
-
+        <!-- Skills Section end here -->
+        <!-- Projects Section start here -->
         <section class="section" id="projects">
             <div class="container">
                 <div class="section-title">
@@ -295,9 +304,8 @@
                 </div>
                 <div class="projects-container">
                     <div class="project-card fadeInUp" data-tilt style="animation-delay:.3s">
-                        <div class="project-image"><img
-                                src="video-s-p.png"
-                                alt="Video Streaming Platform screenshot" loading="lazy">
+                        <div class="project-image"><img src="./assets/video-s-p.png" alt="Video Streaming Platform screenshot"
+                                loading="lazy">
                             <div class="project-overlay">
                                 <a href="https://itubestream.netlify.app/" aria-label="Live Demo" target="_blank"
                                     rel="noopener noreferrer"><i class="fas fa-external-link-alt"
@@ -323,7 +331,8 @@
                 </div>
             </div>
         </section>
-
+        <!-- Projects Section end here -->
+        <!-- Contact Section start here -->
         <section class="section" id="contact">
             <div class="container">
                 <div class="section-title">
@@ -368,7 +377,7 @@
                         </div>
                     </div>
                     <div class="contact-form">
-                        <form id="contactForm" method="POST" action="/api/contact"> 
+                        <form id="contactForm" method="POST" action="/api/contact">
                             <div class="form-group"><label for="name">Your Name</label><input type="text" id="name"
                                     name="name" required></div>
                             <div class="form-group"><label for="email">Your Email</label><input type="email" id="email"
@@ -384,25 +393,26 @@
                 </div>
             </div>
         </section>
-
+        <!-- Contact Section end here -->
     </main>
-
+    <!-- main Section end here -->
+    <!-- Footer Section start here -->
     <footer>
         <div class="container">
             <div class="footer-content">
-                <a href="https://manindrasportfolio.netlify.app/" class="logo">M.Roy</a>
+                <a href="https://manindrasportfolio.netlify.app/" class="logo">Manindra Roy</a>
                 <div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a
                         href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-                <div><a href="https://manindrasportfolio.netlify.app/" aria-label="Old-Portfolio">Old Portfolio</a>
+                <div><a href="https://personal-portfolio-d.vercel.app/" target="_blank" aria-label="Old-Portfolio">Old Portfolio</a>
                 </div>
-                <p class="copyright">© <span id="year"></span> M.Roy. All rights reserved.</p>
+                <p class="copyright">© <span id="year"></span> Manindra Roy. All rights reserved.</p>
             </div>
         </div>
     </footer>
-
+    <!-- Footer Section end here -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
-    
-    <script src="js/main.js"></script> 
+    <script src="js/main.js"></script>
 </body>
+<!-- Body Section end here -->
 
 </html>

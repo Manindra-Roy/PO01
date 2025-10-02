@@ -1,12 +1,11 @@
 // api/contact.js
-
 const express = require("express");
 const bodyParser = require("body-parser");
 const cors = require("cors");
 const nodemailer = require("nodemailer");
-require("dotenv").config(); // Load ENV for local testing
+require("dotenv").config();
 
-// Initialize Express (DO NOT USE app.listen() or express.static() here)
+// Initialize Express app
 const app = express();
 
 // Middleware Setup for the function
@@ -50,7 +49,6 @@ app.post("/api/contact", async (req, res) => {
     await transporter.sendMail(mailOptions);
     res.status(200).json({ message: "Message sent successfully!" });
   } catch (error) {
-    // console.error("❌ ERROR SENDING EMAIL:", error); // Use console.error for Vercel logs
     res.status(500).json({ message: "Failed to send message. Server error." });
   }
 });
