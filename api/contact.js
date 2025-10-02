@@ -24,7 +24,7 @@ const transporter = nodemailer.createTransport({
 
 // 2. API Endpoint Logic
 // Vercel routes requests to /api/contact to app.post("/") in this file
-app.post("/", async (req, res) => {
+app.post("/api/contact", async (req, res) => {
   const { name, email, subject, message } = req.body;
 
   if (!name || !email || !subject || !message) {
